@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is this discount real? Real discount calculator</title>
+<meta name="description" content="Compare a sale price with the earlier prices of the same product, not with the crossed-out price. Free calculator, no account.">
+<link rel="canonical" href="https://disable-0001.github.io/real-discount-checker/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/real-discount-checker/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/real-discount-checker/es/">
+<link rel="alternate" hreflang="pt" href="https://disable-0001.github.io/real-discount-checker/pt/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/real-discount-checker/fr/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/real-discount-checker/de/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/real-discount-checker/">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Is this discount real? Real discount calculator","url":"https://disable-0001.github.io/real-discount-checker/","description":"Compare a sale price with the earlier prices of the same product, not with the crossed-out price. Free calculator, no account.","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"HYPEIBIZA","url":"https://hypeibiza.com/"}}</script>
+</head>
+<body>
+<nav><b>English</b> <a href="es/" lang="es" hreflang="es">Español</a> <a href="pt/" lang="pt" hreflang="pt">Português</a> <a href="fr/" lang="fr" hreflang="fr">Français</a> <a href="de/" lang="de" hreflang="de">Deutsch</a></nav>
+<main>
+<h1>Is this discount real?</h1>
+<p>A discount is real when today's price is lower than the usual price of the same product at the same shop in the last weeks. The crossed-out price does not show that. On Black Friday 2026 the crossed-out prices of 66,791 trainers promised a median reduction of 30%. Against the usual October price, the real saving was 12%.</p>
+<form id="f" onsubmit="return false">
+<label>Price today<input name="now" inputmode="decimal" required placeholder="91.00"></label>
+<label>Crossed-out price (optional)<input name="tag" inputmode="decimal" placeholder="130.00"></label>
+<label class="wide">Earlier prices at the same shop, one per line. A date is optional.<textarea name="hist" rows="6" required placeholder="2026-11-03 100.00&#10;2026-11-17 88.00&#10;110.00"></textarea></label>
+<button>Calculate</button>
+</form>
+<div id="out" role="status"></div>
+<p class="note">The calculation runs in your browser. The page sends no data.</p>
+<h2>Example</h2>
+<p>A shop sells a trainer for 91 euros with a crossed-out price of 130 euros. The label promises 30%. In the last weeks the trainer cost 100, 100, 100, 95, 88 and 110 euros. The usual price is 100 euros, so the real saving is 9%. The shop already asked 88 euros in the last 30 days, so the price is not a new low.</p>
+<h2>How to check a discount in five steps</h2>
+<ol><li>Write down the price of the product today, in your size.</li><li>Find what the same shop asked in the last weeks. Use a price history, an old order mail or a saved copy of the page.</li><li>Take the middle price of that list. That is the usual price.</li><li>Calculate: (usual price − price today) ÷ usual price × 100. That is the real discount.</li><li>Compare the price today with other shops. A real discount at one shop can still be dearer than the normal price at another.</li></ol>
+<h2>What our price studies show</h2>
+<ul><li>One in three products on sale on Black Friday 2026 cost the same as in October or more. <a href="https://hypeibiza.com/data/black-friday-2026">hypeibiza.com</a></li><li>One month before Black Friday, 30% of 68,413 trainers with a crossed-out price were cheaper at the same shop at some time in the 30 days before. Only 3% were at a new low. <a href="https://hypeibiza.com/data/black-friday">hypeibiza.com</a></li><li>On 16 December 2026, 48% of the trainers that were on sale on Black Friday cost more, 18% cost less and 35% cost the same. <a href="https://hypeibiza.com/data/christmas-2026">hypeibiza.com</a></li><li>The lowest price is not always the price of your size. For 31.5% of 4,202 trainers, men's EU 42 or women's EU 39 costs more: a median of 15.03 euros. <a href="https://hypeibiza.com/data/size-price">hypeibiza.com</a></li><li>The dearest shop asks a median of 38% more than the cheapest shop for the same trainer. <a href="https://hypeibiza.com/data/price-spread">hypeibiza.com</a></li></ul>
+<h2>The 30-day rule in the European Union</h2>
+<p>When a shop announces a price reduction, it must show the prior price: the lowest price that it applied in a period of at least 30 days before the reduction (Article 6a of Directive 98/6/EC). In case C-330/23 the Court of Justice said that a percentage must be calculated from that price. Countries can make exceptions, for example for goods that spoil fast. A recommended retail price is a different reference. This page calculates; it does not say that a shop breaks a rule. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528">Directive 98/6/EC</a>, <a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152en.pdf">Judgment C-330/23 (press release)</a>.</p>
+</main>
+<footer><p>Made by <a href="https://hypeibiza.com/en">HYPEIBIZA</a>, a price comparison site for sneakers. Its product pages compare the price of today with the usual price of the last 90 days. <a href="https://github.com/disable-0001/sneaker-price-data">Open data of the studies</a>. <a href="https://github.com/disable-0001/real-discount-checker">GitHub</a>.</p></footer>
+<script type="module">
+import { check, parse, price } from "./discount.js";
+const R = {"promised":"The label promises","real":"Real saving against the usual price","usual":"Usual price (median of your list)","low":"Lowest price of the last 30 days"}, V = {"new_low":"The price is lower than every price of the last 30 days.","below_usual":"The price is below the usual price, but the shop already asked this price or less. It is not a new low.","below_unknown":"The price is below the usual price. Your list has no price of the last 30 days.","usual":"This is the usual price. There is no saving.","dearer":"This is more than the usual price.","none":"Type the price of today and at least one earlier price."}, f = document.getElementById("f"), out = document.getElementById("out");
+const eur = new Intl.NumberFormat("en", { minimumFractionDigits: 2, maximumFractionDigits: 2 }), pct = new Intl.NumberFormat("en", { style: "percent", maximumFractionDigits: 1 });
+f.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const r = check(price(f.now.value), price(f.tag.value), parse(f.hist.value));
+  out.replaceChildren();
+  const p = document.createElement("p"); p.className = "verdict"; p.textContent = r ? V[r.verdict] : V.none; out.append(p);
+  if (!r) return;
+  const dl = document.createElement("dl");
+  for (const [k, v] of [[R.promised, r.promised === null ? null : pct.format(r.promised / 100)], [R.real, pct.format(r.real / 100)], [R.usual, eur.format(r.usual)], [R.low, r.low30 === null ? null : eur.format(r.low30)]]) {
+    if (v === null) continue;
+    const dt = document.createElement("dt"), dd = document.createElement("dd"); dt.textContent = k; dd.textContent = v; dl.append(dt, dd);
+  }
+  out.append(dl);
+});
+</script>
+</body>
+</html>
