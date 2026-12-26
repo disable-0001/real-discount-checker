@@ -49,7 +49,7 @@ check(91, 130, parse("2026-11-17 88\n2026-11-24 110\n100"));
 
 ## Otros idiomas
 
-[English](README.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md)
 
 Hecho por [HYPEIBIZA](https://hypeibiza.com/), un comparador de precios de zapatillas. Sus fichas comparan el precio de hoy con el precio habitual de los últimos 90 días.
 

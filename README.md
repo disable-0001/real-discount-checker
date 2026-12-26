@@ -49,7 +49,7 @@ check(91, 130, parse("2026-11-17 88\n2026-11-24 110\n100"));
 
 ## Other languages
 
-[Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+[Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md)
 
 Made by [HYPEIBIZA](https://hypeibiza.com/en), a price comparison site for sneakers. Its product pages compare the price of today with the usual price of the last 90 days.
 

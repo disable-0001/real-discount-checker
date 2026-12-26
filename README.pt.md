@@ -49,7 +49,7 @@ check(91, 130, parse("2026-11-17 88\n2026-11-24 110\n100"));
 
 ## Outras línguas
 
-[English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md)
 
 Feito pela [HYPEIBIZA](https://hypeibiza.com/en), um comparador de preços de sapatilhas (site em inglês, espanhol, francês e alemão). As páginas de produto comparam o preço de hoje com o preço habitual dos últimos 90 dias.
 

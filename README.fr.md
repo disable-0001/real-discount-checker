@@ -49,7 +49,7 @@ check(91, 130, parse("2026-11-17 88\n2026-11-24 110\n100"));
 
 ## Autres langues
 
-[English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md)
+[English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md)
 
 Réalisé par [HYPEIBIZA](https://hypeibiza.com/fr), un comparateur de prix de baskets. Ses fiches comparent le prix du jour avec le prix habituel des 90 derniers jours.
 

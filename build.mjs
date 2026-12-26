@@ -5,7 +5,7 @@ const SITE = "https://disable-0001.github.io/real-discount-checker/", REPO = "ht
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const html = (s) => esc(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
 const law = (l) => `https://eur-lex.europa.eu/legal-content/${l.toUpperCase()}/TXT/?uri=CELEX:01998L0006-20220528`;
-const court = (l) => `https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152${l}.pdf`;
+const court = (l) => `https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152${l === "nl" ? "en" : l}.pdf`;
 const alts = Object.entries(T).map(([l, t]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${t.dir}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${SITE}">`;
 
 for (const [l, t] of Object.entries(T)) {
